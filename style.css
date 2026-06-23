@@ -1,0 +1,305 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f8fafc;
+    color:#1e293b;
+    line-height:1.6;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    min-height:70vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px 20px;
+    background:linear-gradient(135deg,#4f46e5,#8b5cf6);
+    color:white;
+}
+
+.hero-content{
+    max-width:700px;
+}
+
+.badge{
+    display:inline-block;
+    padding:10px 20px;
+    border-radius:30px;
+    background:rgba(255,255,255,.15);
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:3rem;
+    line-height:1.1;
+    margin-bottom:15px;
+}
+
+.hero h1 span{
+    color:#ddd6fe;
+}
+
+.hero p{
+    margin-bottom:25px;
+    font-size:1.05rem;
+}
+
+.hero-btn{
+    display:inline-block;
+    text-decoration:none;
+    background:white;
+    color:#4f46e5;
+    padding:14px 28px;
+    border-radius:14px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.hero-btn:hover{
+    transform:translateY(-3px);
+}
+
+/* =========================
+   APP CONTAINER
+========================= */
+
+.app-container{
+    max-width:900px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+/* =========================
+   MENU
+========================= */
+
+.menu{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+    margin-bottom:25px;
+}
+
+.menu button{
+    border:none;
+    background:#4f46e5;
+    color:white;
+    padding:12px 18px;
+    border-radius:12px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.menu button:hover{
+    background:#4338ca;
+}
+
+/* =========================
+   PAGES
+========================= */
+
+.page{
+    display:none;
+}
+
+.page.active{
+    display:block;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.card{
+    background:white;
+    border-radius:18px;
+    padding:20px;
+    border:1px solid #e2e8f0;
+}
+
+.card h2{
+    margin-bottom:20px;
+    color:#4f46e5;
+}
+
+/* =========================
+   SUBJECTS
+========================= */
+
+.subject-input{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.subject-input input{
+    flex:1;
+    padding:12px;
+    border:none;
+    outline:none;
+    border-radius:12px;
+    background:#f1f5f9;
+}
+
+.subject-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px;
+    margin-bottom:10px;
+    border-radius:12px;
+    background:#f8fafc;
+    border:1px solid #e2e8f0;
+}
+
+.subject-left{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.subject-delete{
+    background:#ef4444;
+    padding:8px 12px;
+}
+
+.subject-delete:hover{
+    background:#dc2626;
+}
+
+/* =========================
+   TEXTAREA
+========================= */
+
+textarea{
+    width:100%;
+    min-height:180px;
+    padding:15px;
+    border:none;
+    outline:none;
+    resize:none;
+    border-radius:12px;
+    background:#f1f5f9;
+    margin-bottom:15px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+button{
+    border:none;
+    background:#4f46e5;
+    color:white;
+    padding:12px 20px;
+    border-radius:12px;
+    cursor:pointer;
+}
+
+/* =========================
+   TIMER
+========================= */
+
+#timer{
+    text-align:center;
+    font-size:2.8rem;
+    font-weight:700;
+    color:#4f46e5;
+    margin:20px 0;
+}
+
+.timer-buttons{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+}
+
+#breakReminder{
+    text-align:center;
+    margin-top:15px;
+    font-weight:600;
+    color:#22c55e;
+}
+
+/* =========================
+   DASHBOARD
+========================= */
+
+.progress-box{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.stat{
+    flex:1;
+    min-width:140px;
+    text-align:center;
+    padding:20px;
+    border-radius:14px;
+    background:#eef2ff;
+}
+
+.stat h3{
+    font-size:2rem;
+    color:#4f46e5;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    margin-top:40px;
+    padding:30px;
+    text-align:center;
+    background:#1e1b4b;
+    color:white;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:2.2rem;
+    }
+
+    .subject-input{
+        flex-direction:column;
+    }
+
+    .subject-item{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:10px;
+    }
+
+    .timer-buttons{
+        flex-direction:column;
+    }
+
+    #timer{
+        font-size:2.2rem;
+    }
+}

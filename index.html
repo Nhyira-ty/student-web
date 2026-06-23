@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyTrack</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="badge">
+                📚 Smart Study & Wellness Tracker
+            </span>
+
+            <h1>
+                Track Your Learning.
+                <span>Build Better Habits.</span>
+            </h1>
+
+            <p>
+                Organize your studies, save notes, track subjects,
+                and stay focused with a study timer.
+            </p>
+
+            <a href="#app" class="hero-btn">
+                Open StudyTrack →
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- APP -->
+
+    <section id="app" class="app-container">
+
+        <!-- MENU -->
+
+        <nav class="menu">
+
+            <button onclick="showSection('dashboardPage')">
+                🏠 Dashboard
+            </button>
+
+            <button onclick="showSection('subjectsPage')">
+                📚 Subjects
+            </button>
+
+            <button onclick="showSection('notesPage')">
+                📝 Notes
+            </button>
+
+            <button onclick="showSection('timerPage')">
+                ⏱ Timer
+            </button>
+
+        </nav>
+
+        <!-- DASHBOARD -->
+
+        <div id="dashboardPage" class="page">
+
+            <div class="card">
+
+                <h2>📊 Dashboard</h2>
+
+                <div class="progress-box">
+
+                    <div class="stat">
+                        <h3 id="subjectCount">0</h3>
+                        <p>Subjects Studied</p>
+                    </div>
+
+                    <div class="stat">
+                        <h3 id="sessionCount">0</h3>
+                        <p>Study Sessions</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- SUBJECTS -->
+
+        <div id="subjectsPage" class="page">
+
+            <div class="card">
+
+                <h2>📚 Subjects Studied Today</h2>
+
+                <div class="subject-input">
+
+                    <input
+                        type="text"
+                        id="subjectInput"
+                        placeholder="Enter a subject..."
+                    >
+
+                    <button id="addSubjectBtn">
+                        Add
+                    </button>
+
+                </div>
+
+                <div id="subjectsList"></div>
+
+            </div>
+
+        </div>
+
+        <!-- NOTES -->
+
+        <div id="notesPage" class="page">
+
+            <div class="card">
+
+                <h2>📝 What I Learned Today</h2>
+
+                <textarea
+                    id="summary"
+                    placeholder="Write your notes here..."
+                ></textarea>
+
+                <button id="saveBtn">
+                    Save Notes
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- TIMER -->
+
+        <div id="timerPage" class="page">
+
+            <div class="card">
+
+                <h2>⏱ Study Timer</h2>
+
+                <div id="timer">
+                    25:00
+                </div>
+
+                <div class="timer-buttons">
+
+                    <button id="startBtn">
+                        Start
+                    </button>
+
+                    <button id="pauseBtn">
+                        Pause
+                    </button>
+
+                    <button id="resetBtn">
+                        Reset
+                    </button>
+
+                </div>
+
+                <div id="breakReminder"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>📚 StudyTrack</h3>
+
+        <p>
+            Track Your Learning. Build Better Habits.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
